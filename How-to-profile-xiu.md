@@ -2,4 +2,4 @@ We can use [flamegraph](https://github.com/flamegraph-rs/flamegraph) to profile 
 
     sudo flamegraph -o my_flamegraph.svg -- ./xiu -w
 
-And then open the svg file in browser
+And then open the svg file in browser to see the flame graph.
